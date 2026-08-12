@@ -1,0 +1,1461 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pokémon TTRPG Skill Tree</title>
+  <link rel="stylesheet" href="pokemon_skill_tree.css">
+</head>
+<body>
+  <header class="page-header">
+    <div>
+      <p class="eyebrow">Pokémon TTRPG • Campaign Beta</p>
+      <h1>Trainer Skill Tree</h1>
+      <p class="subtitle">HTML/CSS visual generated directly from the 129 decided nodes in <code>skilltree_data.py</code>.</p>
+    </div>
+    <div class="legend" aria-label="Legend">
+      <span><i class="swatch passive"></i> Passive</span>
+      <span><i class="swatch unlockable"></i> Unlockable</span>
+      <span><i class="swatch warp"></i> Warp</span>
+      <span><i class="swatch class"></i> Class</span>
+    </div>
+  </header>
+
+  <section class="instructions">
+    Scroll around the board. Hover or focus a node to read its exact effect and connections.
+    Unlocking still follows the bot's reachability rules; this file is a visual reference, not a replacement for campaign state.
+  </section>
+
+  <main class="viewport">
+    <section class="tree" style="width:2118px;height:2080px" aria-label="Skill tree graph">
+      <svg class="connectors" width="2118" height="2080" viewBox="0 0 2118 2080" aria-hidden="true">
+        <line x1="1102.9" y1="160.1" x2="1027.2" y2="244.8" /><line x1="1102.9" y1="160.1" x2="1182.4" y2="247.9" /><line x1="1027.2" y1="244.8" x2="1017.5" y2="331.9" /><line x1="1182.4" y1="247.9" x2="1188.0" y2="323.9" /><line x1="1188.0" y1="323.9" x2="1191.8" y2="426.4" /><line x1="1188.0" y1="323.9" x2="1290.6" y2="416.5" /><line x1="1017.5" y1="331.9" x2="1015.8" y2="425.0" /><line x1="1017.5" y1="331.9" x2="922.3" y2="414.4" /><line x1="922.3" y1="414.4" x2="1015.8" y2="425.0" /><line x1="922.3" y1="414.4" x2="862.7" y2="489.6" /><line x1="1290.6" y1="416.5" x2="1191.8" y2="426.4" /><line x1="1290.6" y1="416.5" x2="1355.8" y2="492.2" /><line x1="862.7" y1="489.6" x2="931.1" y2="563.4" /><line x1="1355.8" y1="492.2" x2="1281.5" y2="561.5" /><line x1="615.1" y1="553.9" x2="630.0" y2="647.8" /><line x1="1459.2" y1="558.6" x2="1355.7" y2="596.4" /><line x1="1459.2" y1="558.6" x2="1508.9" y2="646.1" /><line x1="1281.5" y1="561.5" x2="1355.7" y2="596.4" /><line x1="1281.5" y1="561.5" x2="1178.1" y2="628.2" /><line x1="931.1" y1="563.4" x2="1015.0" y2="633.4" /><line x1="931.1" y1="563.4" x2="914.9" y2="659.1" /><line x1="1938.8" y1="604.4" x2="1883.3" y2="696.3" /><line x1="1178.1" y1="628.2" x2="1095.1" y2="682.9" /><line x1="1015.0" y1="633.4" x2="1095.1" y2="682.9" /><line x1="1508.9" y1="646.1" x2="1580.1" y2="771.3" /><line x1="630.0" y1="647.8" x2="633.3" y2="714.8" /><line x1="914.9" y1="659.1" x2="824.4" y2="705.9" /><line x1="1390.5" y1="663.0" x2="1427.3" y2="711.7" /><line x1="1095.1" y1="682.9" x2="1161.6" y2="720.7" /><line x1="1095.1" y1="682.9" x2="1017.7" y2="723.9" /><line x1="1883.3" y1="696.3" x2="1833.6" y2="744.2" /><line x1="824.4" y1="705.9" x2="794.9" y2="839.9" /><line x1="1427.3" y1="711.7" x2="1489.9" y2="735.4" /><line x1="1427.3" y1="711.7" x2="1381.0" y2="738.5" /><line x1="633.3" y1="714.8" x2="730.2" y2="763.8" /><line x1="633.3" y1="714.8" x2="571.6" y2="777.6" /><line x1="1161.6" y1="720.7" x2="1206.1" y2="764.0" /><line x1="1017.7" y1="723.9" x2="988.8" y2="769.0" /><line x1="1489.9" y1="735.4" x2="1439.7" y2="763.9" /><line x1="324.1" y1="738.1" x2="376.2" y2="833.2" /><line x1="1381.0" y1="738.5" x2="1439.7" y2="763.9" /><line x1="1381.0" y1="738.5" x2="1338.0" y2="767.5" /><line x1="1833.6" y1="744.2" x2="1748.2" y2="834.2" /><line x1="730.2" y1="763.8" x2="794.9" y2="839.9" /><line x1="730.2" y1="763.8" x2="541.2" y2="855.0" /><line x1="1439.7" y1="763.9" x2="1514.8" y2="833.6" /><line x1="1206.1" y1="764.0" x2="1093.6" y2="883.0" /><line x1="1338.0" y1="767.5" x2="1293.5" y2="823.7" /><line x1="988.8" y1="769.0" x2="1093.6" y2="883.0" /><line x1="1580.1" y1="771.3" x2="1667.4" y2="791.7" /><line x1="1580.1" y1="771.3" x2="1514.8" y2="833.6" /><line x1="571.6" y1="777.6" x2="541.2" y2="855.0" /><line x1="1667.4" y1="791.7" x2="1748.2" y2="834.2" /><line x1="1293.5" y1="823.7" x2="1377.5" y2="891.5" /><line x1="376.2" y1="833.2" x2="293.9" y2="876.6" /><line x1="376.2" y1="833.2" x2="428.9" y2="902.0" /><line x1="1514.8" y1="833.6" x2="1377.5" y2="891.5" /><line x1="1748.2" y1="834.2" x2="1775.8" y2="897.4" /><line x1="794.9" y1="839.9" x2="790.1" y2="914.7" /><line x1="541.2" y1="855.0" x2="428.9" y2="902.0" /><line x1="293.9" y1="876.6" x2="206.9" y2="955.5" /><line x1="1377.5" y1="891.5" x2="1417.1" y2="988.5" /><line x1="1775.8" y1="897.4" x2="1734.7" y2="1002.4" /><line x1="428.9" y1="902.0" x2="387.4" y2="998.5" /><line x1="1631.8" y1="908.7" x2="1734.7" y2="1002.4" /><line x1="790.1" y1="914.7" x2="786.7" y2="998.0" /><line x1="387.4" y1="998.5" x2="487.9" y2="1044.9" /><line x1="1734.7" y1="1002.4" x2="1836.8" y2="1069.6" /><line x1="487.9" y1="1044.9" x2="473.4" y2="1136.6" /><line x1="487.9" y1="1044.9" x2="637.7" y2="1163.5" /><line x1="1836.8" y1="1069.6" x2="1814.8" y2="1141.9" /><line x1="473.4" y1="1136.6" x2="540.6" y2="1201.2" /><line x1="1814.8" y1="1141.9" x2="1680.0" y2="1145.1" /><line x1="1814.8" y1="1141.9" x2="1844.3" y2="1229.0" /><line x1="1680.0" y1="1145.1" x2="1705.1" y2="1234.7" /><line x1="637.7" y1="1163.5" x2="540.6" y2="1201.2" /><line x1="637.7" y1="1163.5" x2="637.9" y2="1318.0" /><line x1="1844.3" y1="1229.0" x2="1799.8" y2="1295.3" /><line x1="1705.1" y1="1234.7" x2="1799.8" y2="1295.3" /><line x1="1432.0" y1="1246.4" x2="1538.1" y2="1325.0" /><line x1="782.5" y1="1252.8" x2="637.9" y2="1318.0" /><line x1="782.5" y1="1252.8" x2="783.6" y2="1383.1" /><line x1="1799.8" y1="1295.3" x2="1723.8" y2="1345.0" /><line x1="637.9" y1="1318.0" x2="662.7" y2="1408.0" /><line x1="1538.1" y1="1325.0" x2="1612.6" y2="1370.5" /><line x1="311.9" y1="1328.4" x2="416.8" y2="1368.5" /><line x1="1723.8" y1="1345.0" x2="1612.6" y2="1370.5" /><line x1="1723.8" y1="1345.0" x2="1797.6" y2="1385.0" /><line x1="416.8" y1="1368.5" x2="495.9" y2="1408.7" /><line x1="1612.6" y1="1370.5" x2="1575.9" y2="1448.5" /><line x1="783.6" y1="1383.1" x2="844.1" y2="1448.1" /><line x1="1797.6" y1="1385.0" x2="1908.9" y2="1405.7" /><line x1="1797.6" y1="1385.0" x2="1775.6" y2="1468.7" /><line x1="1352.9" y1="1388.0" x2="1280.6" y2="1442.5" /><line x1="1100.8" y1="1403.1" x2="1086.4" y2="1508.7" /><line x1="1908.9" y1="1405.7" x2="1915.8" y2="1515.7" /><line x1="662.7" y1="1408.0" x2="568.4" y2="1461.8" /><line x1="662.7" y1="1408.0" x2="670.0" y2="1573.0" /><line x1="495.9" y1="1408.7" x2="495.0" y2="1538.0" /><line x1="1280.6" y1="1442.5" x2="1305.7" y2="1490.8" /><line x1="844.1" y1="1448.1" x2="925.5" y2="1491.1" /><line x1="1575.9" y1="1448.5" x2="1526.0" y2="1525.9" /><line x1="568.4" y1="1461.8" x2="571.9" y2="1575.4" /><line x1="1775.6" y1="1468.7" x2="1845.5" y2="1476.4" /><line x1="1775.6" y1="1468.7" x2="1713.6" y2="1515.5" /><line x1="1845.5" y1="1476.4" x2="1915.8" y2="1515.7" /><line x1="1305.7" y1="1490.8" x2="1320.0" y2="1540.2" /><line x1="925.5" y1="1491.1" x2="761.4" y2="1497.0" /><line x1="761.4" y1="1497.0" x2="808.5" y2="1570.3" /><line x1="1086.4" y1="1508.7" x2="1163.6" y2="1557.8" /><line x1="1086.4" y1="1508.7" x2="1014.4" y2="1570.2" /><line x1="1713.6" y1="1515.5" x2="1726.5" y2="1584.1" /><line x1="1526.0" y1="1525.9" x2="1561.8" y2="1611.1" /><line x1="495.0" y1="1538.0" x2="571.9" y2="1575.4" /><line x1="1320.0" y1="1540.2" x2="1283.6" y2="1583.7" /><line x1="1163.6" y1="1557.8" x2="1242.8" y2="1616.8" /><line x1="1163.6" y1="1557.8" x2="1071.6" y2="1619.8" /><line x1="1014.4" y1="1570.2" x2="896.3" y2="1581.7" /><line x1="1014.4" y1="1570.2" x2="1071.6" y2="1619.8" /><line x1="808.5" y1="1570.3" x2="896.3" y2="1581.7" /><line x1="808.5" y1="1570.3" x2="712.1" y2="1622.3" /><line x1="670.0" y1="1573.0" x2="712.1" y2="1622.3" /><line x1="571.9" y1="1575.4" x2="428.2" y2="1797.4" /><line x1="1283.6" y1="1583.7" x2="1242.8" y2="1616.8" /><line x1="1726.5" y1="1584.1" x2="1695.2" y2="1760.7" /><line x1="1561.8" y1="1611.1" x2="1445.1" y2="1678.9" /><line x1="1561.8" y1="1611.1" x2="1613.6" y2="1681.0" /><line x1="1242.8" y1="1616.8" x2="1332.3" y2="1660.2" /><line x1="1242.8" y1="1616.8" x2="1198.6" y2="1692.8" /><line x1="1071.6" y1="1619.8" x2="1102.3" y2="1711.4" /><line x1="712.1" y1="1622.3" x2="736.1" y2="1697.4" /><line x1="712.1" y1="1622.3" x2="654.6" y2="1754.5" /><line x1="1332.3" y1="1660.2" x2="1445.1" y2="1678.9" /><line x1="1613.6" y1="1681.0" x2="1695.2" y2="1760.7" /><line x1="1198.6" y1="1692.8" x2="1150.0" y2="1774.2" /><line x1="736.1" y1="1697.4" x2="827.0" y2="1720.1" /><line x1="1102.3" y1="1711.4" x2="1150.0" y2="1774.2" /><line x1="1102.3" y1="1711.4" x2="946.7" y2="1723.1" /><line x1="654.6" y1="1754.5" x2="537.1" y2="1805.8" /><line x1="1695.2" y1="1760.7" x2="1783.6" y2="1832.2" /><line x1="1150.0" y1="1774.2" x2="1151.7" y2="1853.0" /><line x1="321.1" y1="1774.4" x2="428.2" y2="1797.4" /><line x1="428.2" y1="1797.4" x2="537.1" y2="1805.8" /><line x1="1151.7" y1="1853.0" x2="1121.4" y2="1960.5" />
+      </svg>
+      <article class="node kind-warp"
+            style="left:1102.9px; top:160.1px"
+            title="Warp node. Once one Warp is unlocked, other Warp nodes become reachable shortcuts (they still cost a skill point to unlock)."
+            aria-label="Warp. Warp node. Once one Warp is unlocked, other Warp nodes become reachable shortcuts (they still cost a skill point to unlock).">
+          <div class="node-title">Warp</div>
+          <div class="node-id">WARP_1</div>
+          <div class="tooltip">
+            <strong>Warp</strong>
+            <span>Warp node. Once one Warp is unlocked, other Warp nodes become reachable shortcuts (they still cost a skill point to unlock).</span>
+            <small>Connections: N001, N002</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1027.2px; top:244.8px"
+            title="Increase your Pokémon STAB multiplier by +0.1 (1.5 → 1.6 → 1.7, etc.)."
+            aria-label="+1 Stab Bonus. Increase your Pokémon STAB multiplier by +0.1 (1.5 → 1.6 → 1.7, etc.).">
+          <div class="node-title">+1 Stab Bonus</div>
+          <div class="node-id">N001</div>
+          <div class="tooltip">
+            <strong>+1 Stab Bonus</strong>
+            <span>Increase your Pokémon STAB multiplier by +0.1 (1.5 → 1.6 → 1.7, etc.).</span>
+            <small>Connections: N004, WARP_1</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1182.4px; top:247.9px"
+            title="+1 on Nature rolls."
+            aria-label="+1 On Nature Rolls. +1 on Nature rolls.">
+          <div class="node-title">+1 On Nature Rolls</div>
+          <div class="node-id">N002</div>
+          <div class="tooltip">
+            <strong>+1 On Nature Rolls</strong>
+            <span>+1 on Nature rolls.</span>
+            <small>Connections: N003, WARP_1</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1188.0px; top:323.9px"
+            title="+1 on History rolls."
+            aria-label="+1 On History Rolls. +1 on History rolls.">
+          <div class="node-title">+1 On History Rolls</div>
+          <div class="node-id">N003</div>
+          <div class="tooltip">
+            <strong>+1 On History Rolls</strong>
+            <span>+1 on History rolls.</span>
+            <small>Connections: MYSTIC_WEATHER, N002, N006</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1017.5px; top:331.9px"
+            title="Increase your Pokémon STAB multiplier by +0.1 (1.5 → 1.6 → 1.7, etc.)."
+            aria-label="+1 Stab Bonus. Increase your Pokémon STAB multiplier by +0.1 (1.5 → 1.6 → 1.7, etc.).">
+          <div class="node-title">+1 Stab Bonus</div>
+          <div class="node-id">N004</div>
+          <div class="tooltip">
+            <strong>+1 Stab Bonus</strong>
+            <span>Increase your Pokémon STAB multiplier by +0.1 (1.5 → 1.6 → 1.7, etc.).</span>
+            <small>Connections: ARCANE_SHELL, N001, N005</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:922.3px; top:414.4px"
+            title="Your Pokémon gain +1 Sp. Defense."
+            aria-label="+1 Spdef. Your Pokémon gain +1 Sp. Defense.">
+          <div class="node-title">+1 Spdef</div>
+          <div class="node-id">N005</div>
+          <div class="tooltip">
+            <strong>+1 Spdef</strong>
+            <span>Your Pokémon gain +1 Sp. Defense.</span>
+            <small>Connections: ARCANE_SHELL, N004, N007</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1290.6px; top:416.5px"
+            title="+1 on Nature rolls."
+            aria-label="+1 On Nature Rolls. +1 on Nature rolls.">
+          <div class="node-title">+1 On Nature Rolls</div>
+          <div class="node-id">N006</div>
+          <div class="tooltip">
+            <strong>+1 On Nature Rolls</strong>
+            <span>+1 on Nature rolls.</span>
+            <small>Connections: MYSTIC_WEATHER, N003, N008</small>
+          </div>
+        </article><article class="node kind-unlockable"
+            style="left:1015.8px; top:425.0px"
+            title="Choose a type each long rest; attacks of that type have -2 to hit you and their damage is reduced by Scaled PB."
+            aria-label="Arcane Shell. Choose a type each long rest; attacks of that type have -2 to hit you and their damage is reduced by Scaled PB.">
+          <div class="node-title">Arcane Shell</div>
+          <div class="node-id">ARCANE_SHELL</div>
+          <div class="tooltip">
+            <strong>Arcane Shell</strong>
+            <span>Choose a type each long rest; attacks of that type have -2 to hit you and their damage is reduced by Scaled PB.</span>
+            <small>Connections: N004, N005</small>
+          </div>
+        </article><article class="node kind-unlockable"
+            style="left:1191.8px; top:426.4px"
+            title="Weather or terrain effects made by your or your allies’ Pokémon last 2 extra turns."
+            aria-label="Mystic Weather. Weather or terrain effects made by your or your allies’ Pokémon last 2 extra turns.">
+          <div class="node-title">Mystic Weather</div>
+          <div class="node-id">MYSTIC_WEATHER</div>
+          <div class="tooltip">
+            <strong>Mystic Weather</strong>
+            <span>Weather or terrain effects made by your or your allies’ Pokémon last 2 extra turns.</span>
+            <small>Connections: N003, N006</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:862.7px; top:489.6px"
+            title="+1 on Arcana rolls."
+            aria-label="+1 On Arcana Rolls. +1 on Arcana rolls.">
+          <div class="node-title">+1 On Arcana Rolls</div>
+          <div class="node-id">N007</div>
+          <div class="tooltip">
+            <strong>+1 On Arcana Rolls</strong>
+            <span>+1 on Arcana rolls.</span>
+            <small>Connections: N005, N011</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1355.8px; top:492.2px"
+            title="Reduce damaging status effects by ½ Scaled PB."
+            aria-label="-1 Damage From Status Effects. Reduce damaging status effects by ½ Scaled PB.">
+          <div class="node-title">-1 Damage From Status Effects</div>
+          <div class="node-id">N008</div>
+          <div class="tooltip">
+            <strong>-1 Damage From Status Effects</strong>
+            <span>Reduce damaging status effects by ½ Scaled PB.</span>
+            <small>Connections: N006, N010</small>
+          </div>
+        </article><article class="node kind-unlockable"
+            style="left:615.1px; top:553.9px"
+            title="First attack in combat gains 1 extra damage die."
+            aria-label="Battle Rush. First attack in combat gains 1 extra damage die.">
+          <div class="node-title">Battle Rush</div>
+          <div class="node-id">BATTLE_RUSH</div>
+          <div class="tooltip">
+            <strong>Battle Rush</strong>
+            <span>First attack in combat gains 1 extra damage die.</span>
+            <small>Connections: N016</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1459.2px; top:558.6px"
+            title="Rest healing gains +½ Scaled PB for each copy of this node."
+            aria-label="+1 Rest Healing. Rest healing gains +½ Scaled PB for each copy of this node.">
+          <div class="node-title">+1 Rest Healing</div>
+          <div class="node-id">N009</div>
+          <div class="tooltip">
+            <strong>+1 Rest Healing</strong>
+            <span>Rest healing gains +½ Scaled PB for each copy of this node.</span>
+            <small>Connections: N012, N015</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1281.5px; top:561.5px"
+            title="Increase your Pokémon STAB multiplier by +0.1 (1.5 → 1.6 → 1.7, etc.)."
+            aria-label="+1 Stab Bonus. Increase your Pokémon STAB multiplier by +0.1 (1.5 → 1.6 → 1.7, etc.).">
+          <div class="node-title">+1 Stab Bonus</div>
+          <div class="node-id">N010</div>
+          <div class="tooltip">
+            <strong>+1 Stab Bonus</strong>
+            <span>Increase your Pokémon STAB multiplier by +0.1 (1.5 → 1.6 → 1.7, etc.).</span>
+            <small>Connections: N008, N012, N013</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:931.1px; top:563.4px"
+            title="Critical hits gain +Scaled PB damage."
+            aria-label="Critical Hits Gain +2 Damage. Critical hits gain +Scaled PB damage.">
+          <div class="node-title">Critical Hits Gain +2 Damage</div>
+          <div class="node-id">N011</div>
+          <div class="tooltip">
+            <strong>Critical Hits Gain +2 Damage</strong>
+            <span>Critical hits gain +Scaled PB damage.</span>
+            <small>Connections: N007, N014, N017</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1355.7px; top:596.4px"
+            title="+1 on History rolls."
+            aria-label="+1 On History Rolls. +1 on History rolls.">
+          <div class="node-title">+1 On History Rolls</div>
+          <div class="node-id">N012</div>
+          <div class="tooltip">
+            <strong>+1 On History Rolls</strong>
+            <span>+1 on History rolls.</span>
+            <small>Connections: N009, N010</small>
+          </div>
+        </article><article class="node kind-warp"
+            style="left:1938.8px; top:604.4px"
+            title="Warp node. Once one Warp is unlocked, other Warp nodes become reachable shortcuts (they still cost a skill point to unlock)."
+            aria-label="Warp. Warp node. Once one Warp is unlocked, other Warp nodes become reachable shortcuts (they still cost a skill point to unlock).">
+          <div class="node-title">Warp</div>
+          <div class="node-id">WARP_2</div>
+          <div class="tooltip">
+            <strong>Warp</strong>
+            <span>Warp node. Once one Warp is unlocked, other Warp nodes become reachable shortcuts (they still cost a skill point to unlock).</span>
+            <small>Connections: N019</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1178.1px; top:628.2px"
+            title="+1 on Arcana rolls."
+            aria-label="+1 On Arcana Rolls. +1 on Arcana rolls.">
+          <div class="node-title">+1 On Arcana Rolls</div>
+          <div class="node-id">N013</div>
+          <div class="tooltip">
+            <strong>+1 On Arcana Rolls</strong>
+            <span>+1 on Arcana rolls.</span>
+            <small>Connections: N010, N018</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1015.0px; top:633.4px"
+            title="Your Pokémon gain +1 Health (+5 Max HP with the campaign HP formula)."
+            aria-label="+2 Hp. Your Pokémon gain +1 Health (+5 Max HP with the campaign HP formula).">
+          <div class="node-title">+2 Hp</div>
+          <div class="node-id">N014</div>
+          <div class="tooltip">
+            <strong>+2 Hp</strong>
+            <span>Your Pokémon gain +1 Health (+5 Max HP with the campaign HP formula).</span>
+            <small>Connections: N011, N018</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1508.9px; top:646.1px"
+            title="Your Pokémon gain +5 ft movement speed."
+            aria-label="+5 Movement Speed. Your Pokémon gain +5 ft movement speed.">
+          <div class="node-title">+5 Movement Speed</div>
+          <div class="node-id">N015</div>
+          <div class="tooltip">
+            <strong>+5 Movement Speed</strong>
+            <span>Your Pokémon gain +5 ft movement speed.</span>
+            <small>Connections: N009, N033</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:630.0px; top:647.8px"
+            title="Your Pokémon gain +1 maximum PP when PP tracking is enabled."
+            aria-label="+1 Pp Max. Your Pokémon gain +1 maximum PP when PP tracking is enabled.">
+          <div class="node-title">+1 Pp Max</div>
+          <div class="node-id">N016</div>
+          <div class="tooltip">
+            <strong>+1 Pp Max</strong>
+            <span>Your Pokémon gain +1 maximum PP when PP tracking is enabled.</span>
+            <small>Connections: BATTLE_RUSH, N022</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:914.9px; top:659.1px"
+            title="Special moves gain +½ Scaled PB damage."
+            aria-label="Special Moves Deal +1 Damage. Special moves gain +½ Scaled PB damage.">
+          <div class="node-title">Special Moves Deal +1 Damage</div>
+          <div class="node-id">N017</div>
+          <div class="tooltip">
+            <strong>Special Moves Deal +1 Damage</strong>
+            <span>Special moves gain +½ Scaled PB damage.</span>
+            <small>Connections: N011, N020</small>
+          </div>
+        </article><article class="node kind-unlockable"
+            style="left:1390.5px; top:663.0px"
+            title="Once per short rest, command Guard (+2 vs forced movement and +2 AC), Attack (+2 to hit), or Aid (+2 to an ally’s attack rolls and +Scaled PB to healing moves)."
+            aria-label="Commander. Once per short rest, command Guard (+2 vs forced movement and +2 AC), Attack (+2 to hit), or Aid (+2 to an ally’s attack rolls and +Scaled PB to healing moves).">
+          <div class="node-title">Commander</div>
+          <div class="node-id">COMMANDER</div>
+          <div class="tooltip">
+            <strong>Commander</strong>
+            <span>Once per short rest, command Guard (+2 vs forced movement and +2 AC), Attack (+2 to hit), or Aid (+2 to an ally’s attack rolls and +Scaled PB to healing moves).</span>
+            <small>Connections: N021</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1095.1px; top:682.9px"
+            title="Reduce the DC of your capture throws by 1."
+            aria-label="-1 Dc On Capture Throws. Reduce the DC of your capture throws by 1.">
+          <div class="node-title">-1 Dc On Capture Throws</div>
+          <div class="node-id">N018</div>
+          <div class="tooltip">
+            <strong>-1 Dc On Capture Throws</strong>
+            <span>Reduce the DC of your capture throws by 1.</span>
+            <small>Connections: N013, N014, N023, N024</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1883.3px; top:696.3px"
+            title="Increase your Pokémon STAB multiplier by +0.1 (1.5 → 1.6 → 1.7, etc.)."
+            aria-label="+1 Stab Bonus. Increase your Pokémon STAB multiplier by +0.1 (1.5 → 1.6 → 1.7, etc.).">
+          <div class="node-title">+1 Stab Bonus</div>
+          <div class="node-id">N019</div>
+          <div class="tooltip">
+            <strong>+1 Stab Bonus</strong>
+            <span>Increase your Pokémon STAB multiplier by +0.1 (1.5 → 1.6 → 1.7, etc.).</span>
+            <small>Connections: N027, WARP_2</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:824.4px; top:705.9px"
+            title="Your Pokémon gain +1 Sp. Attack."
+            aria-label="+1 Spatk. Your Pokémon gain +1 Sp. Attack.">
+          <div class="node-title">+1 Spatk</div>
+          <div class="node-id">N020</div>
+          <div class="tooltip">
+            <strong>+1 Spatk</strong>
+            <span>Your Pokémon gain +1 Sp. Attack.</span>
+            <small>Connections: N017, N040</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1427.3px; top:711.7px"
+            title="Your Pokémon gain +1 Health (+5 Max HP with the campaign HP formula)."
+            aria-label="+2 Hp. Your Pokémon gain +1 Health (+5 Max HP with the campaign HP formula).">
+          <div class="node-title">+2 Hp</div>
+          <div class="node-id">N021</div>
+          <div class="tooltip">
+            <strong>+2 Hp</strong>
+            <span>Your Pokémon gain +1 Health (+5 Max HP with the campaign HP formula).</span>
+            <small>Connections: COMMANDER, N025, N026</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:633.3px; top:714.8px"
+            title="Your Pokémon gain +1 Health (+5 Max HP with the campaign HP formula)."
+            aria-label="+2 Hp. Your Pokémon gain +1 Health (+5 Max HP with the campaign HP formula).">
+          <div class="node-title">+2 Hp</div>
+          <div class="node-id">N022</div>
+          <div class="tooltip">
+            <strong>+2 Hp</strong>
+            <span>Your Pokémon gain +1 Health (+5 Max HP with the campaign HP formula).</span>
+            <small>Connections: N016, N028, N034</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1161.6px; top:720.7px"
+            title="Your Pokémon gain +1 maximum PP when PP tracking is enabled."
+            aria-label="+1 Pp Max. Your Pokémon gain +1 maximum PP when PP tracking is enabled.">
+          <div class="node-title">+1 Pp Max</div>
+          <div class="node-id">N023</div>
+          <div class="tooltip">
+            <strong>+1 Pp Max</strong>
+            <span>Your Pokémon gain +1 maximum PP when PP tracking is enabled.</span>
+            <small>Connections: N018, N030</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1017.7px; top:723.9px"
+            title="Special moves gain +Scaled PB damage."
+            aria-label="Special Moves Deal +2 Damage. Special moves gain +Scaled PB damage.">
+          <div class="node-title">Special Moves Deal +2 Damage</div>
+          <div class="node-id">N024</div>
+          <div class="tooltip">
+            <strong>Special Moves Deal +2 Damage</strong>
+            <span>Special moves gain +Scaled PB damage.</span>
+            <small>Connections: N018, N032</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1489.9px; top:735.4px"
+            title="+1 on Perception rolls."
+            aria-label="+1 On Perception Rolls. +1 on Perception rolls.">
+          <div class="node-title">+1 On Perception Rolls</div>
+          <div class="node-id">N025</div>
+          <div class="tooltip">
+            <strong>+1 On Perception Rolls</strong>
+            <span>+1 on Perception rolls.</span>
+            <small>Connections: N021, N029</small>
+          </div>
+        </article><article class="node kind-unlockable"
+            style="left:324.1px; top:738.1px"
+            title="After defeating an enemy, gain temporary HP equal to 2 × Scaled PB; uses per short rest remain equal to normal PB."
+            aria-label="Battle Frenzy. After defeating an enemy, gain temporary HP equal to 2 × Scaled PB; uses per short rest remain equal to normal PB.">
+          <div class="node-title">Battle Frenzy</div>
+          <div class="node-id">BATTLE_FRENZY</div>
+          <div class="tooltip">
+            <strong>Battle Frenzy</strong>
+            <span>After defeating an enemy, gain temporary HP equal to 2 × Scaled PB; uses per short rest remain equal to normal PB.</span>
+            <small>Connections: N037</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1381.0px; top:738.5px"
+            title="+1 on Survival rolls."
+            aria-label="+1 On Survival Rolls. +1 on Survival rolls.">
+          <div class="node-title">+1 On Survival Rolls</div>
+          <div class="node-id">N026</div>
+          <div class="tooltip">
+            <strong>+1 On Survival Rolls</strong>
+            <span>+1 on Survival rolls.</span>
+            <small>Connections: N021, N029, N031</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1833.6px; top:744.2px"
+            title="Your Pokémon gain +1 maximum PP when PP tracking is enabled."
+            aria-label="+1 Pp Max. Your Pokémon gain +1 maximum PP when PP tracking is enabled.">
+          <div class="node-title">+1 Pp Max</div>
+          <div class="node-id">N027</div>
+          <div class="tooltip">
+            <strong>+1 Pp Max</strong>
+            <span>Your Pokémon gain +1 maximum PP when PP tracking is enabled.</span>
+            <small>Connections: N019, N039</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:730.2px; top:763.8px"
+            title="Your Pokémon gain +1 Attack."
+            aria-label="+1 Attack. Your Pokémon gain +1 Attack.">
+          <div class="node-title">+1 Attack</div>
+          <div class="node-id">N028</div>
+          <div class="tooltip">
+            <strong>+1 Attack</strong>
+            <span>Your Pokémon gain +1 Attack.</span>
+            <small>Connections: N022, N040, N041</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1439.7px; top:763.9px"
+            title="Reduce the DC of your capture throws by 1."
+            aria-label="-1 Dc On Capture Throws. Reduce the DC of your capture throws by 1.">
+          <div class="node-title">-1 Dc On Capture Throws</div>
+          <div class="node-id">N029</div>
+          <div class="tooltip">
+            <strong>-1 Dc On Capture Throws</strong>
+            <span>Reduce the DC of your capture throws by 1.</span>
+            <small>Connections: N025, N026, N038</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1206.1px; top:764.0px"
+            title="Your Pokémon gain +1 maximum PP when PP tracking is enabled."
+            aria-label="+1 Pp Max. Your Pokémon gain +1 maximum PP when PP tracking is enabled.">
+          <div class="node-title">+1 Pp Max</div>
+          <div class="node-id">N030</div>
+          <div class="tooltip">
+            <strong>+1 Pp Max</strong>
+            <span>Your Pokémon gain +1 maximum PP when PP tracking is enabled.</span>
+            <small>Connections: CLASS_ELEMENTALIST, N023</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1338.0px; top:767.5px"
+            title="+1 on Insight rolls."
+            aria-label="+1 On Insight Rolls. +1 on Insight rolls.">
+          <div class="node-title">+1 On Insight Rolls</div>
+          <div class="node-id">N031</div>
+          <div class="tooltip">
+            <strong>+1 On Insight Rolls</strong>
+            <span>+1 on Insight rolls.</span>
+            <small>Connections: N026, N036</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:988.8px; top:769.0px"
+            title="Rest healing gains +½ Scaled PB for each copy of this node."
+            aria-label="+1 Rest Healing. Rest healing gains +½ Scaled PB for each copy of this node.">
+          <div class="node-title">+1 Rest Healing</div>
+          <div class="node-id">N032</div>
+          <div class="tooltip">
+            <strong>+1 Rest Healing</strong>
+            <span>Rest healing gains +½ Scaled PB for each copy of this node.</span>
+            <small>Connections: CLASS_ELEMENTALIST, N024</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1580.1px; top:771.3px"
+            title="+1 on Insight rolls."
+            aria-label="+1 On Insight Rolls. +1 on Insight rolls.">
+          <div class="node-title">+1 On Insight Rolls</div>
+          <div class="node-id">N033</div>
+          <div class="tooltip">
+            <strong>+1 On Insight Rolls</strong>
+            <span>+1 on Insight rolls.</span>
+            <small>Connections: N015, N035, N038</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:571.6px; top:777.6px"
+            title="Reduce the DC of your capture throws by 1."
+            aria-label="-1 Dc On Capture Throws. Reduce the DC of your capture throws by 1.">
+          <div class="node-title">-1 Dc On Capture Throws</div>
+          <div class="node-id">N034</div>
+          <div class="tooltip">
+            <strong>-1 Dc On Capture Throws</strong>
+            <span>Reduce the DC of your capture throws by 1.</span>
+            <small>Connections: N022, N041</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1667.4px; top:791.7px"
+            title="+1 Stealth while in tall grass."
+            aria-label="+1 Stealth In Tall Grass. +1 Stealth while in tall grass.">
+          <div class="node-title">+1 Stealth In Tall Grass</div>
+          <div class="node-id">N035</div>
+          <div class="tooltip">
+            <strong>+1 Stealth In Tall Grass</strong>
+            <span>+1 Stealth while in tall grass.</span>
+            <small>Connections: N033, N039</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1293.5px; top:823.7px"
+            title="Rest healing gains +½ Scaled PB for each copy of this node."
+            aria-label="+1 Rest Healing. Rest healing gains +½ Scaled PB for each copy of this node.">
+          <div class="node-title">+1 Rest Healing</div>
+          <div class="node-id">N036</div>
+          <div class="tooltip">
+            <strong>+1 Rest Healing</strong>
+            <span>Rest healing gains +½ Scaled PB for each copy of this node.</span>
+            <small>Connections: N031, N043</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:376.2px; top:833.2px"
+            title="Your Pokémon gain +1 maximum PP when PP tracking is enabled."
+            aria-label="+1 Pp Max. Your Pokémon gain +1 maximum PP when PP tracking is enabled.">
+          <div class="node-title">+1 Pp Max</div>
+          <div class="node-id">N037</div>
+          <div class="tooltip">
+            <strong>+1 Pp Max</strong>
+            <span>Your Pokémon gain +1 maximum PP when PP tracking is enabled.</span>
+            <small>Connections: BATTLE_FRENZY, N042, N045</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1514.8px; top:833.6px"
+            title="+1 on Perception rolls."
+            aria-label="+1 On Perception Rolls. +1 on Perception rolls.">
+          <div class="node-title">+1 On Perception Rolls</div>
+          <div class="node-id">N038</div>
+          <div class="tooltip">
+            <strong>+1 On Perception Rolls</strong>
+            <span>+1 on Perception rolls.</span>
+            <small>Connections: N029, N033, N043</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1748.2px; top:834.2px"
+            title="Your Pokémon gain +1 Health (+5 Max HP with the campaign HP formula)."
+            aria-label="+2 Hp. Your Pokémon gain +1 Health (+5 Max HP with the campaign HP formula).">
+          <div class="node-title">+2 Hp</div>
+          <div class="node-id">N039</div>
+          <div class="tooltip">
+            <strong>+2 Hp</strong>
+            <span>Your Pokémon gain +1 Health (+5 Max HP with the campaign HP formula).</span>
+            <small>Connections: N027, N035, N044</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:794.9px; top:839.9px"
+            title="Your Pokémon gain +1 maximum PP when PP tracking is enabled."
+            aria-label="+1 Pp Max. Your Pokémon gain +1 maximum PP when PP tracking is enabled.">
+          <div class="node-title">+1 Pp Max</div>
+          <div class="node-id">N040</div>
+          <div class="tooltip">
+            <strong>+1 Pp Max</strong>
+            <span>Your Pokémon gain +1 maximum PP when PP tracking is enabled.</span>
+            <small>Connections: N020, N028, N046</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:541.2px; top:855.0px"
+            title="Your Pokémon gain +1 Initiative."
+            aria-label="+1 Initiative. Your Pokémon gain +1 Initiative.">
+          <div class="node-title">+1 Initiative</div>
+          <div class="node-id">N041</div>
+          <div class="tooltip">
+            <strong>+1 Initiative</strong>
+            <span>Your Pokémon gain +1 Initiative.</span>
+            <small>Connections: N028, N034, N045</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:293.9px; top:876.6px"
+            title="Critical hits gain +Scaled PB damage."
+            aria-label="Critical Hits Gain +2 Damage. Critical hits gain +Scaled PB damage.">
+          <div class="node-title">Critical Hits Gain +2 Damage</div>
+          <div class="node-id">N042</div>
+          <div class="tooltip">
+            <strong>Critical Hits Gain +2 Damage</strong>
+            <span>Critical hits gain +Scaled PB damage.</span>
+            <small>Connections: N037, WARP_3</small>
+          </div>
+        </article><article class="node kind-class class-node class-elementalist"
+            style="left:1093.6px; top:883.0px"
+            title="Elementalist class box."
+            aria-label="Elementalist. Elementalist class box.">
+          <div class="node-title">Elementalist</div>
+          <div class="node-id">CLASS_ELEMENTALIST</div>
+          <div class="tooltip">
+            <strong>Elementalist</strong>
+            <span>Elementalist class box.</span>
+            <small>Connections: N030, N032</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1377.5px; top:891.5px"
+            title="Reduce the DC of your capture throws by 1."
+            aria-label="-1 Dc On Capture Throws. Reduce the DC of your capture throws by 1.">
+          <div class="node-title">-1 Dc On Capture Throws</div>
+          <div class="node-id">N043</div>
+          <div class="tooltip">
+            <strong>-1 Dc On Capture Throws</strong>
+            <span>Reduce the DC of your capture throws by 1.</span>
+            <small>Connections: CLASS_TACTICIAN, N036, N038</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1775.8px; top:897.4px"
+            title="+1 on Perception rolls."
+            aria-label="+1 On Perception Rolls. +1 on Perception rolls.">
+          <div class="node-title">+1 On Perception Rolls</div>
+          <div class="node-id">N044</div>
+          <div class="tooltip">
+            <strong>+1 On Perception Rolls</strong>
+            <span>+1 on Perception rolls.</span>
+            <small>Connections: N039, N048</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:428.9px; top:902.0px"
+            title="+10 lb carry capacity."
+            aria-label="+10 Ib Carry Capacity. +10 lb carry capacity.">
+          <div class="node-title">+10 Ib Carry Capacity</div>
+          <div class="node-id">N045</div>
+          <div class="tooltip">
+            <strong>+10 Ib Carry Capacity</strong>
+            <span>+10 lb carry capacity.</span>
+            <small>Connections: N037, N041, N047</small>
+          </div>
+        </article><article class="node kind-unlockable"
+            style="left:1631.8px; top:908.7px"
+            title="+2 to hit an enemy that did not move during its last turn."
+            aria-label="Calculated. +2 to hit an enemy that did not move during its last turn.">
+          <div class="node-title">Calculated</div>
+          <div class="node-id">CALCULATED</div>
+          <div class="tooltip">
+            <strong>Calculated</strong>
+            <span>+2 to hit an enemy that did not move during its last turn.</span>
+            <small>Connections: N048</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:790.1px; top:914.7px"
+            title="Your Pokémon gain +1 maximum PP when PP tracking is enabled."
+            aria-label="+1 Pp Max. Your Pokémon gain +1 maximum PP when PP tracking is enabled.">
+          <div class="node-title">+1 Pp Max</div>
+          <div class="node-id">N046</div>
+          <div class="tooltip">
+            <strong>+1 Pp Max</strong>
+            <span>Your Pokémon gain +1 maximum PP when PP tracking is enabled.</span>
+            <small>Connections: CLASS_VANGUARD, N040</small>
+          </div>
+        </article><article class="node kind-warp"
+            style="left:206.9px; top:955.5px"
+            title="Warp node. Once one Warp is unlocked, other Warp nodes become reachable shortcuts (they still cost a skill point to unlock)."
+            aria-label="Warp. Warp node. Once one Warp is unlocked, other Warp nodes become reachable shortcuts (they still cost a skill point to unlock).">
+          <div class="node-title">Warp</div>
+          <div class="node-id">WARP_3</div>
+          <div class="tooltip">
+            <strong>Warp</strong>
+            <span>Warp node. Once one Warp is unlocked, other Warp nodes become reachable shortcuts (they still cost a skill point to unlock).</span>
+            <small>Connections: N042</small>
+          </div>
+        </article><article class="node kind-class class-node class-tactician"
+            style="left:1417.1px; top:988.5px"
+            title="Tactician class box."
+            aria-label="Tactician. Tactician class box.">
+          <div class="node-title">Tactician</div>
+          <div class="node-id">CLASS_TACTICIAN</div>
+          <div class="tooltip">
+            <strong>Tactician</strong>
+            <span>Tactician class box.</span>
+            <small>Connections: N043</small>
+          </div>
+        </article><article class="node kind-class class-node class-vanguard"
+            style="left:786.7px; top:998.0px"
+            title="Vanguard class box."
+            aria-label="Vanguard. Vanguard class box.">
+          <div class="node-title">Vanguard</div>
+          <div class="node-id">CLASS_VANGUARD</div>
+          <div class="tooltip">
+            <strong>Vanguard</strong>
+            <span>Vanguard class box.</span>
+            <small>Connections: N046</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:387.4px; top:998.5px"
+            title="Your Pokémon gain +5 ft movement speed."
+            aria-label="+5 Movement Speed. Your Pokémon gain +5 ft movement speed.">
+          <div class="node-title">+5 Movement Speed</div>
+          <div class="node-id">N047</div>
+          <div class="tooltip">
+            <strong>+5 Movement Speed</strong>
+            <span>Your Pokémon gain +5 ft movement speed.</span>
+            <small>Connections: N045, N049</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1734.7px; top:1002.4px"
+            title="Your Pokémon gain +1 Initiative."
+            aria-label="+1 Initiative. Your Pokémon gain +1 Initiative.">
+          <div class="node-title">+1 Initiative</div>
+          <div class="node-id">N048</div>
+          <div class="tooltip">
+            <strong>+1 Initiative</strong>
+            <span>Your Pokémon gain +1 Initiative.</span>
+            <small>Connections: CALCULATED, N044, N050</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:487.9px; top:1044.9px"
+            title="Reduce the DC of your capture throws by 1."
+            aria-label="-1 Dc On Capture Throws. Reduce the DC of your capture throws by 1.">
+          <div class="node-title">-1 Dc On Capture Throws</div>
+          <div class="node-id">N049</div>
+          <div class="tooltip">
+            <strong>-1 Dc On Capture Throws</strong>
+            <span>Reduce the DC of your capture throws by 1.</span>
+            <small>Connections: N047, N051, N054</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1836.8px; top:1069.6px"
+            title="Reduce the DC of your capture throws by 1."
+            aria-label="-1 Dc On Capture Throws. Reduce the DC of your capture throws by 1.">
+          <div class="node-title">-1 Dc On Capture Throws</div>
+          <div class="node-id">N050</div>
+          <div class="tooltip">
+            <strong>-1 Dc On Capture Throws</strong>
+            <span>Reduce the DC of your capture throws by 1.</span>
+            <small>Connections: N048, N052</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:473.4px; top:1136.6px"
+            title="Rest healing gains +½ Scaled PB for each copy of this node."
+            aria-label="+1 Rest Healing. Rest healing gains +½ Scaled PB for each copy of this node.">
+          <div class="node-title">+1 Rest Healing</div>
+          <div class="node-id">N051</div>
+          <div class="tooltip">
+            <strong>+1 Rest Healing</strong>
+            <span>Rest healing gains +½ Scaled PB for each copy of this node.</span>
+            <small>Connections: N049, N055</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1814.8px; top:1141.9px"
+            title="+1 to hit targets that have not moved."
+            aria-label="+1 To Hit Against Enemies Who Have Not Moved. +1 to hit targets that have not moved.">
+          <div class="node-title">+1 To Hit Against Enemies Who Have Not Moved</div>
+          <div class="node-id">N052</div>
+          <div class="tooltip">
+            <strong>+1 To Hit Against Enemies Who Have Not Moved</strong>
+            <span>+1 to hit targets that have not moved.</span>
+            <small>Connections: N050, N053, N056</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1680.0px; top:1145.1px"
+            title="Opportunity attacks against your Pokémon have -1 to hit."
+            aria-label="Opportunity Attacks Against You Have -1 To Hit. Opportunity attacks against your Pokémon have -1 to hit.">
+          <div class="node-title">Opportunity Attacks Against You Have -1 To Hit</div>
+          <div class="node-id">N053</div>
+          <div class="tooltip">
+            <strong>Opportunity Attacks Against You Have -1 To Hit</strong>
+            <span>Opportunity attacks against your Pokémon have -1 to hit.</span>
+            <small>Connections: N052, N057</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:637.7px; top:1163.5px"
+            title="Your Pokémon gain +5 ft movement speed."
+            aria-label="+5 Movement Speed. Your Pokémon gain +5 ft movement speed.">
+          <div class="node-title">+5 Movement Speed</div>
+          <div class="node-id">N054</div>
+          <div class="tooltip">
+            <strong>+5 Movement Speed</strong>
+            <span>Your Pokémon gain +5 ft movement speed.</span>
+            <small>Connections: N049, N055, N059</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:540.6px; top:1201.2px"
+            title="Your Pokémon gain +1 Initiative."
+            aria-label="+1 Initiative. Your Pokémon gain +1 Initiative.">
+          <div class="node-title">+1 Initiative</div>
+          <div class="node-id">N055</div>
+          <div class="tooltip">
+            <strong>+1 Initiative</strong>
+            <span>Your Pokémon gain +1 Initiative.</span>
+            <small>Connections: N051, N054</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1844.3px; top:1229.0px"
+            title="Your Pokémon gain +1 maximum PP when PP tracking is enabled."
+            aria-label="+1 Pp Max. Your Pokémon gain +1 maximum PP when PP tracking is enabled.">
+          <div class="node-title">+1 Pp Max</div>
+          <div class="node-id">N056</div>
+          <div class="tooltip">
+            <strong>+1 Pp Max</strong>
+            <span>Your Pokémon gain +1 maximum PP when PP tracking is enabled.</span>
+            <small>Connections: N052, N058</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1705.1px; top:1234.7px"
+            title="+1 on Survival rolls."
+            aria-label="+1 On Survival Rolls. +1 on Survival rolls.">
+          <div class="node-title">+1 On Survival Rolls</div>
+          <div class="node-id">N057</div>
+          <div class="tooltip">
+            <strong>+1 On Survival Rolls</strong>
+            <span>+1 on Survival rolls.</span>
+            <small>Connections: N053, N058</small>
+          </div>
+        </article><article class="node kind-class class-node class-sentinel"
+            style="left:1432.0px; top:1246.4px"
+            title="Sentinel class box."
+            aria-label="Sentinel. Sentinel class box.">
+          <div class="node-title">Sentinel</div>
+          <div class="node-id">CLASS_SENTINEL</div>
+          <div class="tooltip">
+            <strong>Sentinel</strong>
+            <span>Sentinel class box.</span>
+            <small>Connections: N060</small>
+          </div>
+        </article><article class="node kind-class class-node class-trickster"
+            style="left:782.5px; top:1252.8px"
+            title="Trickster class box."
+            aria-label="Trickster. Trickster class box.">
+          <div class="node-title">Trickster</div>
+          <div class="node-id">CLASS_TRICKSTER</div>
+          <div class="tooltip">
+            <strong>Trickster</strong>
+            <span>Trickster class box.</span>
+            <small>Connections: N059, N064</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1799.8px; top:1295.3px"
+            title="Reduce the DC of your capture throws by 1."
+            aria-label="-1 Dc On Capture Throws. Reduce the DC of your capture throws by 1.">
+          <div class="node-title">-1 Dc On Capture Throws</div>
+          <div class="node-id">N058</div>
+          <div class="tooltip">
+            <strong>-1 Dc On Capture Throws</strong>
+            <span>Reduce the DC of your capture throws by 1.</span>
+            <small>Connections: N056, N057, N061</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:637.9px; top:1318.0px"
+            title="Your Pokémon gain +1 Initiative."
+            aria-label="+1 Initiative. Your Pokémon gain +1 Initiative.">
+          <div class="node-title">+1 Initiative</div>
+          <div class="node-id">N059</div>
+          <div class="tooltip">
+            <strong>+1 Initiative</strong>
+            <span>Your Pokémon gain +1 Initiative.</span>
+            <small>Connections: CLASS_TRICKSTER, N054, N067</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1538.1px; top:1325.0px"
+            title="Your Pokémon gain +1 Sp. Defense."
+            aria-label="+1 Spdef. Your Pokémon gain +1 Sp. Defense.">
+          <div class="node-title">+1 Spdef</div>
+          <div class="node-id">N060</div>
+          <div class="tooltip">
+            <strong>+1 Spdef</strong>
+            <span>Your Pokémon gain +1 Sp. Defense.</span>
+            <small>Connections: CLASS_SENTINEL, N063</small>
+          </div>
+        </article><article class="node kind-unlockable"
+            style="left:311.9px; top:1328.4px"
+            title="When your Pokémon attacks an enemy with a status condition, add Scaled PB to damage."
+            aria-label="Cheap Shot. When your Pokémon attacks an enemy with a status condition, add Scaled PB to damage.">
+          <div class="node-title">Cheap Shot</div>
+          <div class="node-id">CHEAP_SHOT</div>
+          <div class="tooltip">
+            <strong>Cheap Shot</strong>
+            <span>When your Pokémon attacks an enemy with a status condition, add Scaled PB to damage.</span>
+            <small>Connections: N062</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1723.8px; top:1345.0px"
+            title="Damage against slowed targets gains +½ Scaled PB."
+            aria-label="Attacks Against Slowed Targets Deal +1 Damage. Damage against slowed targets gains +½ Scaled PB.">
+          <div class="node-title">Attacks Against Slowed Targets Deal +1 Damage</div>
+          <div class="node-id">N061</div>
+          <div class="tooltip">
+            <strong>Attacks Against Slowed Targets Deal +1 Damage</strong>
+            <span>Damage against slowed targets gains +½ Scaled PB.</span>
+            <small>Connections: N058, N063, N065</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:416.8px; top:1368.5px"
+            title="Your Pokémon gain +1 Speed."
+            aria-label="+1 Speed. Your Pokémon gain +1 Speed.">
+          <div class="node-title">+1 Speed</div>
+          <div class="node-id">N062</div>
+          <div class="tooltip">
+            <strong>+1 Speed</strong>
+            <span>Your Pokémon gain +1 Speed.</span>
+            <small>Connections: CHEAP_SHOT, N068</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1612.6px; top:1370.5px"
+            title="+1 to hit on opportunity attacks."
+            aria-label="+1 To Hit On Opportunity Attacks. +1 to hit on opportunity attacks.">
+          <div class="node-title">+1 To Hit On Opportunity Attacks</div>
+          <div class="node-id">N063</div>
+          <div class="tooltip">
+            <strong>+1 To Hit On Opportunity Attacks</strong>
+            <span>+1 to hit on opportunity attacks.</span>
+            <small>Connections: N060, N061, N071</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:783.6px; top:1383.1px"
+            title="Priority moves gain +½ Scaled PB damage."
+            aria-label="Priority Moves Deal +1 Damage. Priority moves gain +½ Scaled PB damage.">
+          <div class="node-title">Priority Moves Deal +1 Damage</div>
+          <div class="node-id">N064</div>
+          <div class="tooltip">
+            <strong>Priority Moves Deal +1 Damage</strong>
+            <span>Priority moves gain +½ Scaled PB damage.</span>
+            <small>Connections: CLASS_TRICKSTER, N070</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1797.6px; top:1385.0px"
+            title="Your Pokémon gain +1 Health (+5 Max HP with the campaign HP formula)."
+            aria-label="+2 Hp. Your Pokémon gain +1 Health (+5 Max HP with the campaign HP formula).">
+          <div class="node-title">+2 Hp</div>
+          <div class="node-id">N065</div>
+          <div class="tooltip">
+            <strong>+2 Hp</strong>
+            <span>Your Pokémon gain +1 Health (+5 Max HP with the campaign HP formula).</span>
+            <small>Connections: N061, N066, N073</small>
+          </div>
+        </article><article class="node kind-unlockable"
+            style="left:1352.9px; top:1388.0px"
+            title="+2 on saves to avoid status conditions for you and allies within 10 ft."
+            aria-label="Thickblooded. +2 on saves to avoid status conditions for you and allies within 10 ft.">
+          <div class="node-title">Thickblooded</div>
+          <div class="node-id">THICKBLOODED</div>
+          <div class="tooltip">
+            <strong>Thickblooded</strong>
+            <span>+2 on saves to avoid status conditions for you and allies within 10 ft.</span>
+            <small>Connections: N069</small>
+          </div>
+        </article><article class="node kind-class class-node class-warden"
+            style="left:1100.8px; top:1403.1px"
+            title="Warden class box."
+            aria-label="Warden. Warden class box.">
+          <div class="node-title">Warden</div>
+          <div class="node-id">CLASS_WARDEN</div>
+          <div class="tooltip">
+            <strong>Warden</strong>
+            <span>Warden class box.</span>
+            <small>Connections: N078</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1908.9px; top:1405.7px"
+            title="+1 Stealth while in tall grass."
+            aria-label="+1 Stealth In Tall Grass. +1 Stealth while in tall grass.">
+          <div class="node-title">+1 Stealth In Tall Grass</div>
+          <div class="node-id">N066</div>
+          <div class="tooltip">
+            <strong>+1 Stealth In Tall Grass</strong>
+            <span>+1 Stealth while in tall grass.</span>
+            <small>Connections: DEATHMATCH, N065</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:662.7px; top:1408.0px"
+            title="Your Pokémon gain +1 maximum PP when PP tracking is enabled."
+            aria-label="+1 Pp Max. Your Pokémon gain +1 maximum PP when PP tracking is enabled.">
+          <div class="node-title">+1 Pp Max</div>
+          <div class="node-id">N067</div>
+          <div class="tooltip">
+            <strong>+1 Pp Max</strong>
+            <span>Your Pokémon gain +1 maximum PP when PP tracking is enabled.</span>
+            <small>Connections: N059, N072, N086</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:495.9px; top:1408.7px"
+            title="+1 Stealth while in tall grass."
+            aria-label="+1 Stealth In Tall Grass. +1 Stealth while in tall grass.">
+          <div class="node-title">+1 Stealth In Tall Grass</div>
+          <div class="node-id">N068</div>
+          <div class="tooltip">
+            <strong>+1 Stealth In Tall Grass</strong>
+            <span>+1 Stealth while in tall grass.</span>
+            <small>Connections: N062, N081</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1280.6px; top:1442.5px"
+            title="Your Pokémon gain +1 Defense."
+            aria-label="+1 Def. Your Pokémon gain +1 Defense.">
+          <div class="node-title">+1 Def</div>
+          <div class="node-id">N069</div>
+          <div class="tooltip">
+            <strong>+1 Def</strong>
+            <span>Your Pokémon gain +1 Defense.</span>
+            <small>Connections: N075, THICKBLOODED</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:844.1px; top:1448.1px"
+            title="Your Pokémon gain +1 maximum PP when PP tracking is enabled."
+            aria-label="+1 Pp Max. Your Pokémon gain +1 maximum PP when PP tracking is enabled.">
+          <div class="node-title">+1 Pp Max</div>
+          <div class="node-id">N070</div>
+          <div class="tooltip">
+            <strong>+1 Pp Max</strong>
+            <span>Your Pokémon gain +1 maximum PP when PP tracking is enabled.</span>
+            <small>Connections: N064, N076</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1575.9px; top:1448.5px"
+            title="+1 on Perception rolls."
+            aria-label="+1 On Perception Rolls. +1 on Perception rolls.">
+          <div class="node-title">+1 On Perception Rolls</div>
+          <div class="node-id">N071</div>
+          <div class="tooltip">
+            <strong>+1 On Perception Rolls</strong>
+            <span>+1 on Perception rolls.</span>
+            <small>Connections: N063, N080</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:568.4px; top:1461.8px"
+            title="Priority moves gain +½ Scaled PB damage."
+            aria-label="Priority Moves Deal +1 Damage. Priority moves gain +½ Scaled PB damage.">
+          <div class="node-title">Priority Moves Deal +1 Damage</div>
+          <div class="node-id">N072</div>
+          <div class="tooltip">
+            <strong>Priority Moves Deal +1 Damage</strong>
+            <span>Priority moves gain +½ Scaled PB damage.</span>
+            <small>Connections: N067, N087</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1775.6px; top:1468.7px"
+            title="+1 Stealth while in tall grass."
+            aria-label="+1 Stealth In Tall Grass. +1 Stealth while in tall grass.">
+          <div class="node-title">+1 Stealth In Tall Grass</div>
+          <div class="node-id">N073</div>
+          <div class="tooltip">
+            <strong>+1 Stealth In Tall Grass</strong>
+            <span>+1 Stealth while in tall grass.</span>
+            <small>Connections: N065, N074, N079</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1845.5px; top:1476.4px"
+            title="Reduce the DC of your capture throws by 1."
+            aria-label="-1 Dc On Capture Throws. Reduce the DC of your capture throws by 1.">
+          <div class="node-title">-1 Dc On Capture Throws</div>
+          <div class="node-id">N074</div>
+          <div class="tooltip">
+            <strong>-1 Dc On Capture Throws</strong>
+            <span>Reduce the DC of your capture throws by 1.</span>
+            <small>Connections: DEATHMATCH, N073</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1305.7px; top:1490.8px"
+            title="Your Pokémon gain +1 Health (+5 Max HP with the campaign HP formula)."
+            aria-label="+2 Hp. Your Pokémon gain +1 Health (+5 Max HP with the campaign HP formula).">
+          <div class="node-title">+2 Hp</div>
+          <div class="node-id">N075</div>
+          <div class="tooltip">
+            <strong>+2 Hp</strong>
+            <span>Your Pokémon gain +1 Health (+5 Max HP with the campaign HP formula).</span>
+            <small>Connections: N069, N082</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:925.5px; top:1491.1px"
+            title="Your Pokémon gain +1 Health (+5 Max HP with the campaign HP formula)."
+            aria-label="+2 Hp. Your Pokémon gain +1 Health (+5 Max HP with the campaign HP formula).">
+          <div class="node-title">+2 Hp</div>
+          <div class="node-id">N076</div>
+          <div class="tooltip">
+            <strong>+2 Hp</strong>
+            <span>Your Pokémon gain +1 Health (+5 Max HP with the campaign HP formula).</span>
+            <small>Connections: N070, N077</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:761.4px; top:1497.0px"
+            title="Inflicting a status condition heals your Pokémon for Scaled PB."
+            aria-label="Inflicting Status Heals +2 Hp. Inflicting a status condition heals your Pokémon for Scaled PB.">
+          <div class="node-title">Inflicting Status Heals +2 Hp</div>
+          <div class="node-id">N077</div>
+          <div class="tooltip">
+            <strong>Inflicting Status Heals +2 Hp</strong>
+            <span>Inflicting a status condition heals your Pokémon for Scaled PB.</span>
+            <small>Connections: N076, N085</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1086.4px; top:1508.7px"
+            title="Your Pokémon gain +1 Health (+5 Max HP with the campaign HP formula)."
+            aria-label="+2 Hp. Your Pokémon gain +1 Health (+5 Max HP with the campaign HP formula).">
+          <div class="node-title">+2 Hp</div>
+          <div class="node-id">N078</div>
+          <div class="tooltip">
+            <strong>+2 Hp</strong>
+            <span>Your Pokémon gain +1 Health (+5 Max HP with the campaign HP formula).</span>
+            <small>Connections: CLASS_WARDEN, N083, N084</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1713.6px; top:1515.5px"
+            title="Your Pokémon gain +1 maximum PP when PP tracking is enabled."
+            aria-label="+1 Pp Max. Your Pokémon gain +1 maximum PP when PP tracking is enabled.">
+          <div class="node-title">+1 Pp Max</div>
+          <div class="node-id">N079</div>
+          <div class="tooltip">
+            <strong>+1 Pp Max</strong>
+            <span>Your Pokémon gain +1 maximum PP when PP tracking is enabled.</span>
+            <small>Connections: CHOKE_POINT, N073</small>
+          </div>
+        </article><article class="node kind-unlockable"
+            style="left:1915.8px; top:1515.7px"
+            title="Enemies under 50% HP cannot disengage without provoking an opportunity attack."
+            aria-label="Deathmatch. Enemies under 50% HP cannot disengage without provoking an opportunity attack.">
+          <div class="node-title">Deathmatch</div>
+          <div class="node-id">DEATHMATCH</div>
+          <div class="tooltip">
+            <strong>Deathmatch</strong>
+            <span>Enemies under 50% HP cannot disengage without provoking an opportunity attack.</span>
+            <small>Connections: N066, N074</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1526.0px; top:1525.9px"
+            title="Increase your Pokémon STAB multiplier by +0.1 (1.5 → 1.6 → 1.7, etc.)."
+            aria-label="+1 Stab Bonus. Increase your Pokémon STAB multiplier by +0.1 (1.5 → 1.6 → 1.7, etc.).">
+          <div class="node-title">+1 Stab Bonus</div>
+          <div class="node-id">N080</div>
+          <div class="tooltip">
+            <strong>+1 Stab Bonus</strong>
+            <span>Increase your Pokémon STAB multiplier by +0.1 (1.5 → 1.6 → 1.7, etc.).</span>
+            <small>Connections: N071, N090</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:495.0px; top:1538.0px"
+            title="+1 on Stealth rolls."
+            aria-label="+1 On Stealth Rolls. +1 on Stealth rolls.">
+          <div class="node-title">+1 On Stealth Rolls</div>
+          <div class="node-id">N081</div>
+          <div class="tooltip">
+            <strong>+1 On Stealth Rolls</strong>
+            <span>+1 on Stealth rolls.</span>
+            <small>Connections: N068, N087</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1320.0px; top:1540.2px"
+            title="Your Pokémon gain +1 Health (+5 Max HP with the campaign HP formula)."
+            aria-label="+2 Hp. Your Pokémon gain +1 Health (+5 Max HP with the campaign HP formula).">
+          <div class="node-title">+2 Hp</div>
+          <div class="node-id">N082</div>
+          <div class="tooltip">
+            <strong>+2 Hp</strong>
+            <span>Your Pokémon gain +1 Health (+5 Max HP with the campaign HP formula).</span>
+            <small>Connections: N075, N089</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1163.6px; top:1557.8px"
+            title="Your Pokémon gain +1 Health (+5 Max HP with the campaign HP formula)."
+            aria-label="+2 Hp. Your Pokémon gain +1 Health (+5 Max HP with the campaign HP formula).">
+          <div class="node-title">+2 Hp</div>
+          <div class="node-id">N083</div>
+          <div class="tooltip">
+            <strong>+2 Hp</strong>
+            <span>Your Pokémon gain +1 Health (+5 Max HP with the campaign HP formula).</span>
+            <small>Connections: N078, N091, N092</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1014.4px; top:1570.2px"
+            title="All healing gains +½ Scaled PB for each copy of this node."
+            aria-label="+1 All Heals. All healing gains +½ Scaled PB for each copy of this node.">
+          <div class="node-title">+1 All Heals</div>
+          <div class="node-id">N084</div>
+          <div class="tooltip">
+            <strong>+1 All Heals</strong>
+            <span>All healing gains +½ Scaled PB for each copy of this node.</span>
+            <small>Connections: N078, N088, N092</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:808.5px; top:1570.3px"
+            title="Reduce the DC of your capture throws by 1."
+            aria-label="-1 Dc On Capture Throws. Reduce the DC of your capture throws by 1.">
+          <div class="node-title">-1 Dc On Capture Throws</div>
+          <div class="node-id">N085</div>
+          <div class="tooltip">
+            <strong>-1 Dc On Capture Throws</strong>
+            <span>Reduce the DC of your capture throws by 1.</span>
+            <small>Connections: N077, N088, N093</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:670.0px; top:1573.0px"
+            title="+1 on Sleight Of Hand rolls."
+            aria-label="+1 On Sleight Of Hand Rolls. +1 on Sleight Of Hand rolls.">
+          <div class="node-title">+1 On Sleight Of Hand Rolls</div>
+          <div class="node-id">N086</div>
+          <div class="tooltip">
+            <strong>+1 On Sleight Of Hand Rolls</strong>
+            <span>+1 on Sleight Of Hand rolls.</span>
+            <small>Connections: N067, N093</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:571.9px; top:1575.4px"
+            title="Priority moves gain +½ Scaled PB damage."
+            aria-label="Priority Moves Deal +1 Damage. Priority moves gain +½ Scaled PB damage.">
+          <div class="node-title">Priority Moves Deal +1 Damage</div>
+          <div class="node-id">N087</div>
+          <div class="tooltip">
+            <strong>Priority Moves Deal +1 Damage</strong>
+            <span>Priority moves gain +½ Scaled PB damage.</span>
+            <small>Connections: N072, N081, N103</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:896.3px; top:1581.7px"
+            title="+10 lb carry capacity."
+            aria-label="+10 Ib Carry Capacity. +10 lb carry capacity.">
+          <div class="node-title">+10 Ib Carry Capacity</div>
+          <div class="node-id">N088</div>
+          <div class="tooltip">
+            <strong>+10 Ib Carry Capacity</strong>
+            <span>+10 lb carry capacity.</span>
+            <small>Connections: N084, N085</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1283.6px; top:1583.7px"
+            title="Your Pokémon gain +1 Health."
+            aria-label="+1 Health. Your Pokémon gain +1 Health.">
+          <div class="node-title">+1 Health</div>
+          <div class="node-id">N089</div>
+          <div class="tooltip">
+            <strong>+1 Health</strong>
+            <span>Your Pokémon gain +1 Health.</span>
+            <small>Connections: N082, N091</small>
+          </div>
+        </article><article class="node kind-unlockable"
+            style="left:1726.5px; top:1584.1px"
+            title="Enemies moving through difficult terrain provoke opportunity attacks."
+            aria-label="Choke Point. Enemies moving through difficult terrain provoke opportunity attacks.">
+          <div class="node-title">Choke Point</div>
+          <div class="node-id">CHOKE_POINT</div>
+          <div class="tooltip">
+            <strong>Choke Point</strong>
+            <span>Enemies moving through difficult terrain provoke opportunity attacks.</span>
+            <small>Connections: N079, N101</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1561.8px; top:1611.1px"
+            title="Rest healing gains +½ Scaled PB for each copy of this node."
+            aria-label="+1 Rest Healing. Rest healing gains +½ Scaled PB for each copy of this node.">
+          <div class="node-title">+1 Rest Healing</div>
+          <div class="node-id">N090</div>
+          <div class="tooltip">
+            <strong>+1 Rest Healing</strong>
+            <span>Rest healing gains +½ Scaled PB for each copy of this node.</span>
+            <small>Connections: N080, N095, N096</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1242.8px; top:1616.8px"
+            title="Your Pokémon gain +1 Sp. Defense."
+            aria-label="+1 Spdef. Your Pokémon gain +1 Sp. Defense.">
+          <div class="node-title">+1 Spdef</div>
+          <div class="node-id">N091</div>
+          <div class="tooltip">
+            <strong>+1 Spdef</strong>
+            <span>Your Pokémon gain +1 Sp. Defense.</span>
+            <small>Connections: N083, N089, N094, N097</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1071.6px; top:1619.8px"
+            title="All healing gains +½ Scaled PB for each copy of this node."
+            aria-label="+1 All Heals. All healing gains +½ Scaled PB for each copy of this node.">
+          <div class="node-title">+1 All Heals</div>
+          <div class="node-id">N092</div>
+          <div class="tooltip">
+            <strong>+1 All Heals</strong>
+            <span>All healing gains +½ Scaled PB for each copy of this node.</span>
+            <small>Connections: N083, N084, N099</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:712.1px; top:1622.3px"
+            title="Reduce the DC of your capture throws by 1."
+            aria-label="-1 Dc On Capture Throws. Reduce the DC of your capture throws by 1.">
+          <div class="node-title">-1 Dc On Capture Throws</div>
+          <div class="node-id">N093</div>
+          <div class="tooltip">
+            <strong>-1 Dc On Capture Throws</strong>
+            <span>Reduce the DC of your capture throws by 1.</span>
+            <small>Connections: N085, N086, N098, N100</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1332.3px; top:1660.2px"
+            title="+1 on saves against forced movement."
+            aria-label="+1 On Saves Against Forced Movement. +1 on saves against forced movement.">
+          <div class="node-title">+1 On Saves Against Forced Movement</div>
+          <div class="node-id">N094</div>
+          <div class="tooltip">
+            <strong>+1 On Saves Against Forced Movement</strong>
+            <span>+1 on saves against forced movement.</span>
+            <small>Connections: N091, N095</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1445.1px; top:1678.9px"
+            title="The first damaging hit each battle gains +½ Scaled PB damage."
+            aria-label="First Hit Each Battle Deals - Half Of Prof Bonus Damage. The first damaging hit each battle gains +½ Scaled PB damage.">
+          <div class="node-title">First Hit Each Battle Deals - Half Of Prof Bonus Damage</div>
+          <div class="node-id">N095</div>
+          <div class="tooltip">
+            <strong>First Hit Each Battle Deals - Half Of Prof Bonus Damage</strong>
+            <span>The first damaging hit each battle gains +½ Scaled PB damage.</span>
+            <small>Connections: N090, N094</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1613.6px; top:1681.0px"
+            title="+1 to hit on opportunity attacks."
+            aria-label="+1 To Hit On Opportunity Attacks. +1 to hit on opportunity attacks.">
+          <div class="node-title">+1 To Hit On Opportunity Attacks</div>
+          <div class="node-id">N096</div>
+          <div class="tooltip">
+            <strong>+1 To Hit On Opportunity Attacks</strong>
+            <span>+1 to hit on opportunity attacks.</span>
+            <small>Connections: N090, N101</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1198.6px; top:1692.8px"
+            title="Rest healing gains +½ Scaled PB for each copy of this node."
+            aria-label="+1 Rest Healing. Rest healing gains +½ Scaled PB for each copy of this node.">
+          <div class="node-title">+1 Rest Healing</div>
+          <div class="node-id">N097</div>
+          <div class="tooltip">
+            <strong>+1 Rest Healing</strong>
+            <span>Rest healing gains +½ Scaled PB for each copy of this node.</span>
+            <small>Connections: N091, N102</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:736.1px; top:1697.4px"
+            title="+1 on Deception rolls."
+            aria-label="+1 On Deception Rolls. +1 on Deception rolls.">
+          <div class="node-title">+1 On Deception Rolls</div>
+          <div class="node-id">N098</div>
+          <div class="tooltip">
+            <strong>+1 On Deception Rolls</strong>
+            <span>+1 on Deception rolls.</span>
+            <small>Connections: N093, VENOM</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1102.3px; top:1711.4px"
+            title="All healing gains +½ Scaled PB for each copy of this node."
+            aria-label="+1 All Heals. All healing gains +½ Scaled PB for each copy of this node.">
+          <div class="node-title">+1 All Heals</div>
+          <div class="node-id">N099</div>
+          <div class="tooltip">
+            <strong>+1 All Heals</strong>
+            <span>All healing gains +½ Scaled PB for each copy of this node.</span>
+            <small>Connections: N092, N102, STABILIZE</small>
+          </div>
+        </article><article class="node kind-unlockable"
+            style="left:827.0px; top:1720.1px"
+            title="Your status effects gain +2 save DC; damaging conditions add ½ Scaled PB damage."
+            aria-label="Venom. Your status effects gain +2 save DC; damaging conditions add ½ Scaled PB damage.">
+          <div class="node-title">Venom</div>
+          <div class="node-id">VENOM</div>
+          <div class="tooltip">
+            <strong>Venom</strong>
+            <span>Your status effects gain +2 save DC; damaging conditions add ½ Scaled PB damage.</span>
+            <small>Connections: N098</small>
+          </div>
+        </article><article class="node kind-unlockable"
+            style="left:946.7px; top:1723.1px"
+            title="When you or an ally within 15 ft gains HP (temporary or not), every other ally in the aura gains temporary HP equal to half the amount gained."
+            aria-label="Stabilize. When you or an ally within 15 ft gains HP (temporary or not), every other ally in the aura gains temporary HP equal to half the amount gained.">
+          <div class="node-title">Stabilize</div>
+          <div class="node-id">STABILIZE</div>
+          <div class="tooltip">
+            <strong>Stabilize</strong>
+            <span>When you or an ally within 15 ft gains HP (temporary or not), every other ally in the aura gains temporary HP equal to half the amount gained.</span>
+            <small>Connections: N099</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:654.6px; top:1754.5px"
+            title="+1 on Sleight Of Hand rolls."
+            aria-label="+1 On Sleight Of Hand Rolls. +1 on Sleight Of Hand rolls.">
+          <div class="node-title">+1 On Sleight Of Hand Rolls</div>
+          <div class="node-id">N100</div>
+          <div class="tooltip">
+            <strong>+1 On Sleight Of Hand Rolls</strong>
+            <span>+1 on Sleight Of Hand rolls.</span>
+            <small>Connections: N093, N104</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1695.2px; top:1760.7px"
+            title="+1 on Perception rolls."
+            aria-label="+1 On Perception Rolls. +1 on Perception rolls.">
+          <div class="node-title">+1 On Perception Rolls</div>
+          <div class="node-id">N101</div>
+          <div class="tooltip">
+            <strong>+1 On Perception Rolls</strong>
+            <span>+1 on Perception rolls.</span>
+            <small>Connections: CHOKE_POINT, N096, WARP_5</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1150.0px; top:1774.2px"
+            title="Rest healing gains +½ Scaled PB for each copy of this node."
+            aria-label="+1 Rest Healing. Rest healing gains +½ Scaled PB for each copy of this node.">
+          <div class="node-title">+1 Rest Healing</div>
+          <div class="node-id">N102</div>
+          <div class="tooltip">
+            <strong>+1 Rest Healing</strong>
+            <span>Rest healing gains +½ Scaled PB for each copy of this node.</span>
+            <small>Connections: N097, N099, N105</small>
+          </div>
+        </article><article class="node kind-warp"
+            style="left:321.1px; top:1774.4px"
+            title="Warp node. Once one Warp is unlocked, other Warp nodes become reachable shortcuts (they still cost a skill point to unlock)."
+            aria-label="Warp. Warp node. Once one Warp is unlocked, other Warp nodes become reachable shortcuts (they still cost a skill point to unlock).">
+          <div class="node-title">Warp</div>
+          <div class="node-id">WARP_4</div>
+          <div class="tooltip">
+            <strong>Warp</strong>
+            <span>Warp node. Once one Warp is unlocked, other Warp nodes become reachable shortcuts (they still cost a skill point to unlock).</span>
+            <small>Connections: N103</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:428.2px; top:1797.4px"
+            title="+1 on Stealth rolls."
+            aria-label="+1 On Stealth Rolls. +1 on Stealth rolls.">
+          <div class="node-title">+1 On Stealth Rolls</div>
+          <div class="node-id">N103</div>
+          <div class="tooltip">
+            <strong>+1 On Stealth Rolls</strong>
+            <span>+1 on Stealth rolls.</span>
+            <small>Connections: N087, N104, WARP_4</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:537.1px; top:1805.8px"
+            title="+1 on Deception rolls."
+            aria-label="+1 On Deception Rolls. +1 on Deception rolls.">
+          <div class="node-title">+1 On Deception Rolls</div>
+          <div class="node-id">N104</div>
+          <div class="tooltip">
+            <strong>+1 On Deception Rolls</strong>
+            <span>+1 on Deception rolls.</span>
+            <small>Connections: N100, N103</small>
+          </div>
+        </article><article class="node kind-warp"
+            style="left:1783.6px; top:1832.2px"
+            title="Warp node. Once one Warp is unlocked, other Warp nodes become reachable shortcuts (they still cost a skill point to unlock)."
+            aria-label="Warp. Warp node. Once one Warp is unlocked, other Warp nodes become reachable shortcuts (they still cost a skill point to unlock).">
+          <div class="node-title">Warp</div>
+          <div class="node-id">WARP_5</div>
+          <div class="tooltip">
+            <strong>Warp</strong>
+            <span>Warp node. Once one Warp is unlocked, other Warp nodes become reachable shortcuts (they still cost a skill point to unlock).</span>
+            <small>Connections: N101</small>
+          </div>
+        </article><article class="node kind-passive"
+            style="left:1151.7px; top:1853.0px"
+            title="+20 lb carry capacity."
+            aria-label="+20 Ib Carry Capacity. +20 lb carry capacity.">
+          <div class="node-title">+20 Ib Carry Capacity</div>
+          <div class="node-id">N105</div>
+          <div class="tooltip">
+            <strong>+20 Ib Carry Capacity</strong>
+            <span>+20 lb carry capacity.</span>
+            <small>Connections: N102, WARP_6</small>
+          </div>
+        </article><article class="node kind-warp"
+            style="left:1121.4px; top:1960.5px"
+            title="Warp node. Once one Warp is unlocked, other Warp nodes become reachable shortcuts (they still cost a skill point to unlock)."
+            aria-label="Warp. Warp node. Once one Warp is unlocked, other Warp nodes become reachable shortcuts (they still cost a skill point to unlock).">
+          <div class="node-title">Warp</div>
+          <div class="node-id">WARP_6</div>
+          <div class="tooltip">
+            <strong>Warp</strong>
+            <span>Warp node. Once one Warp is unlocked, other Warp nodes become reachable shortcuts (they still cost a skill point to unlock).</span>
+            <small>Connections: N105</small>
+          </div>
+        </article>
+    </section>
+  </main>
+
+  <footer>
+    <strong>Warp rule:</strong> once one Warp node is unlocked, other Warp nodes become reachable shortcuts, but each Warp still costs a skill point to unlock.
+  </footer>
+</body>
+</html>
